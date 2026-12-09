@@ -1,0 +1,21 @@
+test_id,question,expected_category,actual_category,status
+1,How can I borrow a library book?,library,library,PASSED
+2,What are the library opening hours?,library,library,PASSED
+3,How can I renew my library membership?,library,library,PASSED
+4,Where can I find the exam timetable?,exams,exams,PASSED
+5,When will the semester examination start?,exams,exams,PASSED
+6,How can I apply for exam revaluation?,exams,exams,PASSED
+7,How can I access the computer lab?,laboratory,laboratory,PASSED
+8,Where can I find the lab manual?,laboratory,laboratory,PASSED
+9,When are the practical laboratory sessions?,laboratory,laboratory,PASSED
+10,How can I apply for a college bus pass?,other,other,PASSED
+11,Where can I find information about scholarships?,other,other,PASSED
+12,How can I contact the student office?,other,other,PASSED
+H1,Can I return a borrowed book next week?,library,library,PASSED
+H2,Where can I check my library account details?,library,library,PASSED
+H3,How do I download my examination hall ticket?,exams,exams,PASSED
+H4,What is the process for supplementary exams?,exams,exams,PASSED
+H5,Who should I contact about a laboratory instrument?,laboratory,laboratory,PASSED
+H6,How do I submit my practical record?,laboratory,laboratory,PASSED
+H7,Where can I get information about college events?,other,other,PASSED
+H8,How do I update my student contact details?,other,other,PASSED

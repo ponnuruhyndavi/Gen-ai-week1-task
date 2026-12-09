@@ -1,0 +1,9 @@
+test_id,question,expected_category
+H1,Can I return a borrowed book next week?,library
+H2,Where can I check my library account details?,library
+H3,How do I download my examination hall ticket?,exams
+H4,What is the process for supplementary exams?,exams
+H5,Who should I contact about a laboratory instrument?,laboratory
+H6,How do I submit my practical record?,laboratory
+H7,Where can I get information about college events?,other
+H8,How do I update my student contact details?,other

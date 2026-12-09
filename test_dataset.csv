@@ -1,0 +1,13 @@
+test_id,question,expected_category
+1,How can I borrow a library book?,library
+2,What are the library opening hours?,library
+3,How can I renew my library membership?,library
+4,Where can I find the exam timetable?,exams
+5,When will the semester examination start?,exams
+6,How can I apply for exam revaluation?,exams
+7,How can I access the computer lab?,laboratory
+8,Where can I find the lab manual?,laboratory
+9,When are the practical laboratory sessions?,laboratory
+10,How can I apply for a college bus pass?,other
+11,Where can I find information about scholarships?,other
+12,How can I contact the student office?,other
